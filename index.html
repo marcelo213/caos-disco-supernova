@@ -1,0 +1,1300 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Caos Disco — Supernova 2027 en Villa El Salvador, Lima Sur. Compra tu entrada con Yape o tarjeta y recibe tu pase QR digital al instante."
+  />
+  <title>Caos Disco — Supernova 2027 | Entradas y Pase QR</title>
+
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">
+    globalThis.tailwind = globalThis.tailwind || {};
+    globalThis.tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            'primary': '#FF8C94',
+            'on-primary': '#640018',
+            'primary-container': '#FF7481',
+            'on-primary-container': '#4E0011',
+            'secondary': '#FC81AA',
+            'on-secondary': '#59002B',
+            'secondary-container': '#822048',
+            'on-secondary-container': '#FFBFD0',
+            'tertiary': '#BF9CFF',
+            'on-tertiary': '#3C0D7E',
+            'tertiary-container': '#B38CF9',
+            'on-tertiary-container': '#2F006A',
+            'error': '#FF7351',
+            'on-error': '#450900',
+            'error-container': '#B92902',
+            'on-error-container': '#FFD2C8',
+            'background': '#0E0E11',
+            'on-background': '#FBF8FC',
+            'surface': '#0E0E11',
+            'surface-dim': '#0E0E11',
+            'surface-bright': '#2C2C30',
+            'surface-container-lowest': '#000000',
+            'surface-container-low': '#131316',
+            'surface-container': '#19191D',
+            'surface-container-high': '#1F1F23',
+            'surface-container-highest': '#25252A',
+            'on-surface': '#FBF8FC',
+            'surface-variant': '#25252A',
+            'on-surface-variant': '#ACAAAE',
+            'outline': '#767578',
+            'outline-variant': '#48474B',
+            'inverse-surface': '#FBF8FC',
+            'inverse-on-surface': '#555458',
+            'inverse-primary': '#B4253E',
+            'shadow': '#000000',
+            'scrim': '#000000',
+            'whatsapp': '#3DE273',
+            'on-whatsapp': '#003915',
+            'whatsapp-container': '#005322',
+            'on-whatsapp-container': '#66FF8E',
+            'yape': '#F7ACFF',
+            'on-yape': '#560067',
+            'yape-container': '#722182',
+            'on-yape-container': '#FFD6FF',
+          },
+          borderRadius: {
+            'sm': '6px',
+            'DEFAULT': '10px',
+            'md': '12px',
+            'lg': '16px',
+            'xl': '24px',
+            'full': '9999px',
+          },
+          spacing: {
+            'gutter-xs': '4px',
+            'gutter-sm': '8px',
+            'gutter-md': '16px',
+            'gutter-lg': '24px',
+            'gutter-xl': '32px',
+            'section': '40px',
+            'page-margin': '16px',
+          },
+          fontFamily: {
+            'display': ['"Radio Canada Big"', 'sans-serif'],
+            'headline': ['"Radio Canada Big"', 'sans-serif'],
+            'title': ['"Radio Canada Big"', 'sans-serif'],
+            'body': ['"Afacad Flux"', 'sans-serif'],
+            'label': ['"Afacad Flux"', 'sans-serif'],
+            'mono': ['"Spline Sans Mono"', 'monospace'],
+          },
+          fontSize: {
+            'display-lg': ['44px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '800' }],
+            'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '800' }],
+            'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+            'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '700' }],
+            'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+            'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+            'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+            'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '600' }],
+            'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+            'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '500' }],
+          },
+          transitionDuration: {
+            'state-change': '120ms',
+            'surface-enter': '240ms',
+            'surface-exit': '160ms',
+          },
+          transitionTimingFunction: {
+            'state-change': 'ease-out',
+            'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+            'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+          },
+        },
+      },
+    };
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Radio+Canada+Big:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Afacad+Flux:wght@400;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet" />
+
+  <!-- Generador ligero de códigos QR reales escaneables -->
+  <script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.min.js" defer></script>
+
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+
+    [hidden] {
+      display: none !important;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: #0E0E11;
+    }
+
+    body {
+      background-color: #0E0E11;
+      background-image:
+        radial-gradient(circle at 15% 10%, rgba(255, 140, 148, 0.08), transparent 38%),
+        radial-gradient(circle at 85% 20%, rgba(191, 156, 255, 0.08), transparent 36%);
+    }
+
+    dialog::backdrop {
+      background: rgba(0, 0, 0, 0.82);
+    }
+
+    dialog[open] {
+      animation: surface-enter 220ms cubic-bezier(0.2, 0, 0, 1);
+    }
+
+    @keyframes surface-enter {
+      from {
+        opacity: 0;
+        transform: translateY(14px) scale(0.98);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+    }
+
+    .view-panel {
+      animation: view-fade 200ms cubic-bezier(0.2, 0, 0, 1);
+    }
+
+    @keyframes view-fade {
+      from {
+        opacity: 0;
+        transform: translateY(6px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .qr-box svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    .toast-banner {
+      transition: opacity 180ms ease, transform 180ms ease;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary/30 selection:text-on-surface">
+  <div class="min-h-screen w-full flex flex-col relative">
+
+    <!-- ====================================================================
+         VISTA 1: LANDING WEB + MÓVIL (CAOS DISCO SUPERNOVA 2027)
+         ==================================================================== -->
+    <div id="view-landing" class="view-panel flex flex-col flex-1">
+      <header class="sticky top-0 z-20 bg-surface/95 backdrop-blur-md border-b border-outline-variant/30">
+        <div class="max-w-6xl mx-auto px-page-margin lg:px-8 py-3.5 flex items-center justify-between gap-gutter-md">
+          <button type="button" data-nav="landing" class="flex items-center gap-gutter-sm text-left shrink-0">
+            <img
+              src="assets/logo-caos.png"
+              alt="Logo Caos Disco"
+              class="w-10 h-10 rounded-md object-cover border border-outline-variant shrink-0"
+            />
+            <div>
+              <p class="font-headline text-title-lg text-on-surface leading-none">Caos Disco</p>
+              <p class="font-mono text-label-sm text-on-surface-variant">VILLA EL SALVADOR · LIMA SUR</p>
+            </div>
+          </button>
+
+          <!-- Navegación rápida solo en escritorio -->
+          <nav aria-label="Secciones de la página" class="hidden lg:flex items-center gap-6 font-label text-label-lg text-on-surface-variant">
+            <a href="#experience-heading" class="hover:text-on-surface transition-colors">Experiencia</a>
+            <a href="#zones-heading" class="hover:text-on-surface transition-colors">Zonas y precios</a>
+            <a href="#steps-heading" class="hover:text-on-surface transition-colors">Cómo comprar</a>
+            <a href="#location-heading" class="hover:text-on-surface transition-colors">Ubicación</a>
+          </nav>
+
+          <div class="flex items-center gap-gutter-sm">
+            <button
+              type="button"
+              class="open-my-passes-btn hidden inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-yape-container text-on-yape-container border border-yape/60 font-label text-label-sm transition-transform active:scale-95"
+              aria-label="Ver mis pases QR guardados"
+            >
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">qr_code_2</span>
+              <span class="my-passes-badge-text">Mis pases</span>
+            </button>
+
+            <span role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-1.5 rounded-full bg-secondary-container text-on-secondary-container font-label text-label-sm">
+              <span class="inline-block w-2 h-2 rounded-full bg-whatsapp animate-pulse" aria-hidden="true"></span>
+              <span>31 Dic · 11 PM</span>
+            </span>
+
+            <button
+              type="button"
+              data-nav="entradas"
+              class="hidden md:inline-flex items-center gap-1.5 rounded-full bg-primary text-on-primary px-4 py-2 font-label text-label-sm transition-colors hover:bg-primary-container active:scale-95"
+            >
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">confirmation_number</span>
+              <span>Comprar entrada</span>
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <main class="flex-1 w-full max-w-6xl mx-auto px-page-margin lg:px-8 pt-gutter-md lg:pt-8 pb-32 lg:pb-16 flex flex-col gap-section lg:gap-16">
+        <!-- SECTION 1: Hero + Panel de Preventa (2 columnas en escritorio) -->
+        <section aria-labelledby="hero-heading" class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-md lg:gap-8 items-stretch">
+          <!-- Flyer principal -->
+          <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+            <div class="relative rounded-xl overflow-hidden border border-outline-variant bg-surface-container flex-1 min-h-[280px] sm:min-h-[340px] lg:min-h-[470px]">
+              <img
+                src="assets/image_1.png"
+                alt="Pista principal de Caos Disco llena de luces y público"
+                class="absolute inset-0 w-full h-full object-cover"
+              />
+              <div class="relative z-10 h-full min-h-[280px] sm:min-h-[340px] lg:min-h-[470px] bg-gradient-to-t from-surface-container-lowest via-surface/80 to-surface/15 flex flex-col justify-end p-gutter-md lg:p-8 gap-gutter-sm">
+                <span class="self-start px-3 py-1 rounded-sm bg-surface-container-lowest/90 border border-primary/30 font-mono text-mono-md text-primary">
+                  EDICIÓN AÑO NUEVO · LIMA SUR
+                </span>
+                <h1 id="hero-heading" class="font-display text-display-lg-mobile lg:text-display-lg text-on-surface text-balance">
+                  CAOS - SUPERNOVA 2027
+                </h1>
+                <p class="font-body text-body-lg lg:text-[18px] text-on-surface-variant text-pretty max-w-xl">
+                  Despide el año en la fiesta más intensa de Villa El Salvador. Música sin pausa, show de luces y barra full hasta las 6:00 a. m.
+                </p>
+              </div>
+            </div>
+
+            <!-- CTA móvil debajo del hero -->
+            <button
+              type="button"
+              data-nav="entradas"
+              class="lg:hidden w-full inline-flex items-center justify-center gap-gutter-sm rounded-full bg-primary text-on-primary px-gutter-lg py-3.5 font-label text-label-lg transition-all duration-state-change ease-state-change hover:bg-primary-container active:scale-95"
+            >
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">confirmation_number</span>
+              <span>Comprar entrada</span>
+            </button>
+          </div>
+
+          <!-- Panel derecho en escritorio: Cuenta regresiva + Reglas + CTAs -->
+          <div class="lg:col-span-5 flex flex-col justify-between gap-gutter-md rounded-xl bg-surface-container-low/80 border border-outline-variant p-gutter-md lg:p-6">
+            <div class="flex flex-col gap-gutter-md">
+              <!-- Contador de preventa -->
+              <div class="rounded-xl bg-surface-container-high border border-primary/40 p-gutter-md flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span class="font-label text-label-sm text-primary">Cierre de preventa · Supernova</span>
+                  <span class="font-mono text-mono-md text-on-surface-variant">31 DIC</span>
+                </div>
+                <div class="grid grid-cols-4 gap-gutter-xs text-center">
+                  <div class="rounded-md bg-surface-container p-gutter-sm border border-outline-variant">
+                    <p id="cd-days" class="font-headline text-headline-md text-on-surface tabular-nums">06</p>
+                    <p class="font-label text-label-sm text-on-surface-variant">Días</p>
+                  </div>
+                  <div class="rounded-md bg-surface-container p-gutter-sm border border-outline-variant">
+                    <p id="cd-hours" class="font-headline text-headline-md text-on-surface tabular-nums">02</p>
+                    <p class="font-label text-label-sm text-on-surface-variant">Horas</p>
+                  </div>
+                  <div class="rounded-md bg-surface-container p-gutter-sm border border-outline-variant">
+                    <p id="cd-mins" class="font-headline text-headline-md text-on-surface tabular-nums">45</p>
+                    <p class="font-label text-label-sm text-on-surface-variant">Min</p>
+                  </div>
+                  <div class="rounded-md bg-surface-container p-gutter-sm border border-outline-variant">
+                    <p id="cd-secs" class="font-headline text-headline-md text-primary tabular-nums">00</p>
+                    <p class="font-label text-label-sm text-on-surface-variant">Seg</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="flex flex-col gap-gutter-xs">
+                <h2 id="urgency-heading" class="font-headline text-headline-md text-on-surface text-balance">
+                  ¿Por qué asegurar tu pase hoy?
+                </h2>
+                <p class="font-body text-body-md text-on-surface-variant text-pretty">
+                  En puerta el ingreso sube y la cola se llena rápido. Con tu QR digital entras directo.
+                </p>
+              </div>
+
+              <div class="grid grid-cols-1 gap-gutter-sm">
+                <div class="rounded-lg bg-surface-container border border-outline-variant p-3.5 flex items-start gap-gutter-sm">
+                  <span class="material-symbols-outlined text-primary text-title-lg shrink-0" aria-hidden="true">qr_code_2</span>
+                  <div>
+                    <h3 class="font-title text-body-lg font-semibold text-on-surface">Pase QR hasta las 11:00 p. m.</h3>
+                    <p class="font-body text-body-md text-on-surface-variant">Ingreso preferencial mostrando tu código en puerta.</p>
+                  </div>
+                </div>
+                <div class="rounded-lg bg-surface-container border border-outline-variant p-3.5 flex items-start gap-gutter-sm">
+                  <span class="material-symbols-outlined text-tertiary text-title-lg shrink-0" aria-hidden="true">badge</span>
+                  <div>
+                    <h3 class="font-title text-body-lg font-semibold text-on-surface">DNI +18 obligatorio</h3>
+                    <p class="font-body text-body-md text-on-surface-variant">Control de ingreso estricto y ambiente Open Mind seguro.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- CTAs de escritorio arriba del pliegue -->
+            <div class="hidden lg:flex flex-col gap-gutter-sm pt-2">
+              <button
+                type="button"
+                data-nav="entradas"
+                class="w-full inline-flex items-center justify-center gap-gutter-sm rounded-full bg-primary text-on-primary px-gutter-lg py-3.5 font-label text-label-lg transition-all duration-state-change ease-state-change hover:bg-primary-container active:scale-95"
+              >
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">confirmation_number</span>
+                <span>Elegir mi entrada ahora</span>
+              </button>
+              <a
+                href="https://wa.me/51999888777?text=Hola%20Caos%20Disco%2C%20quiero%20info%20para%20CAOS%20SUPERNOVA%202027"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="w-full inline-flex items-center justify-center gap-gutter-xs rounded-full bg-whatsapp text-on-whatsapp px-gutter-md py-3 font-label text-label-lg transition-transform duration-state-change ease-state-change hover:bg-on-whatsapp-container active:scale-95"
+              >
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chat</span>
+                <span>Consultar por WhatsApp</span>
+              </a>
+            </div>
+          </div>
+        </section>
+
+        <!-- SECTION 2: La Experiencia + Galería (grid amplio en escritorio) -->
+        <section aria-labelledby="experience-heading" class="flex flex-col gap-gutter-md lg:gap-6">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-sm">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-mono text-label-sm text-secondary uppercase tracking-wider">La experiencia nocturna</span>
+              <h2 id="experience-heading" class="font-headline text-headline-md lg:text-headline-lg text-on-surface text-balance">
+                7 horas de música, luces y barra full
+              </h2>
+              <p class="font-body text-body-md lg:text-body-lg text-on-surface-variant text-pretty max-w-2xl">
+                DJs residentes e invitados en vivo con reggaetón, electrónica y hits de fin de año.
+              </p>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-md lg:gap-6">
+            <!-- Cabina DJ destacada -->
+            <div class="lg:col-span-7 rounded-xl overflow-hidden border border-outline-variant bg-surface-container flex flex-col">
+              <img
+                src="assets/image_2.png"
+                alt="DJ tocando en cabina de Caos Disco con luces láser"
+                class="w-full h-52 sm:h-64 lg:h-80 object-cover"
+                loading="lazy"
+              />
+              <div class="p-gutter-md lg:p-5 grid grid-cols-3 gap-gutter-sm text-center">
+                <div class="rounded-lg bg-surface-container-low p-2.5 border border-outline-variant/50">
+                  <p class="font-mono text-mono-md lg:text-title-lg text-primary tabular-nums">11 PM</p>
+                  <p class="font-label text-label-sm text-on-surface-variant">Apertura</p>
+                </div>
+                <div class="rounded-lg bg-surface-container-low p-2.5 border border-outline-variant/50">
+                  <p class="font-mono text-mono-md lg:text-title-lg text-secondary tabular-nums">4 DJs</p>
+                  <p class="font-label text-label-sm text-on-surface-variant">En vivo</p>
+                </div>
+                <div class="rounded-lg bg-surface-container-low p-2.5 border border-outline-variant/50">
+                  <p class="font-mono text-mono-md lg:text-title-lg text-tertiary tabular-nums">6 AM</p>
+                  <p class="font-label text-label-sm text-on-surface-variant">Cierre</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Galería complementaria -->
+            <div class="lg:col-span-5 grid grid-cols-2 lg:grid-cols-1 gap-gutter-sm lg:gap-5">
+              <figure class="rounded-xl overflow-hidden border border-outline-variant bg-surface-container flex flex-col">
+                <img
+                  src="assets/image_3.png"
+                  alt="Amigos celebrando en la pista de Caos Disco"
+                  class="w-full h-32 lg:h-40 object-cover"
+                  loading="lazy"
+                />
+                <figcaption class="px-gutter-md py-2.5 font-label text-label-sm lg:text-body-md text-on-surface-variant">
+                  Ambiente Open Mind · Pista principal
+                </figcaption>
+              </figure>
+              <figure class="rounded-xl overflow-hidden border border-outline-variant bg-surface-container flex flex-col">
+                <img
+                  src="assets/image_4.png"
+                  alt="Zona VIP y mesas con botellas en Caos Disco"
+                  class="w-full h-32 lg:h-40 object-cover"
+                  loading="lazy"
+                />
+                <figcaption class="px-gutter-md py-2.5 font-label text-label-sm lg:text-body-md text-on-surface-variant">
+                  Boxes privados y Zona VIP
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+        </section>
+
+        <!-- SECTION 3: Zonas y Precios (3 tarjetas en fila en escritorio) -->
+        <section aria-labelledby="zones-heading" class="flex flex-col gap-gutter-md lg:gap-6">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-sm">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-mono text-label-sm text-primary uppercase tracking-wider">Preventa oficial</span>
+              <h2 id="zones-heading" class="font-headline text-headline-md lg:text-headline-lg text-on-surface text-balance">
+                Zonas disponibles para Supernova
+              </h2>
+              <p class="font-body text-body-md lg:text-body-lg text-on-surface-variant text-pretty">
+                Elige tu experiencia para pasar al pago rápido con Yape o tarjeta.
+              </p>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-sm lg:gap-5">
+            <!-- General -->
+            <button
+              type="button"
+              data-pick-tier="general"
+              class="group w-full text-left rounded-xl bg-surface-container p-gutter-md lg:p-6 border border-outline-variant flex flex-col justify-between gap-gutter-md transition-all duration-state-change hover:border-primary hover:bg-surface-container-high hover:-translate-y-0.5 active:scale-[0.99]"
+            >
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="px-2.5 py-0.5 rounded-full bg-surface-container-high border border-outline-variant font-label text-label-sm text-on-surface-variant">
+                    Más pedida
+                  </span>
+                  <span class="font-mono text-title-lg text-primary tabular-nums">S/ 40.00</span>
+                </div>
+                <h3 class="font-headline text-headline-md text-on-surface">Entrada General</h3>
+                <p class="font-body text-body-md text-on-surface-variant">
+                  Acceso a pista principal + 1 trago de bienvenida antes de las 12:00 a. m.
+                </p>
+              </div>
+              <span class="inline-flex items-center gap-1 font-label text-label-lg text-primary group-hover:translate-x-1 transition-transform">
+                Seleccionar entrada
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+              </span>
+            </button>
+
+            <!-- VIP -->
+            <button
+              type="button"
+              data-pick-tier="vip"
+              class="group w-full text-left rounded-xl bg-surface-container-high p-gutter-md lg:p-6 border border-primary/50 flex flex-col justify-between gap-gutter-md transition-all duration-state-change hover:border-primary hover:-translate-y-0.5 active:scale-[0.99]"
+            >
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="px-2.5 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label text-label-sm">
+                    Recomendada
+                  </span>
+                  <span class="font-mono text-title-lg text-primary tabular-nums">S/ 80.00</span>
+                </div>
+                <h3 class="font-headline text-headline-md text-on-surface">Zona VIP</h3>
+                <p class="font-body text-body-md text-on-surface-variant">
+                  Segundo nivel con vista directa a cabina, barra exclusiva e ingreso rápido sin cola.
+                </p>
+              </div>
+              <span class="inline-flex items-center gap-1 font-label text-label-lg text-primary group-hover:translate-x-1 transition-transform">
+                Seleccionar VIP
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+              </span>
+            </button>
+
+            <!-- Box -->
+            <button
+              type="button"
+              data-pick-tier="box"
+              class="group w-full text-left rounded-xl bg-surface-container p-gutter-md lg:p-6 border border-outline-variant flex flex-col justify-between gap-gutter-md transition-all duration-state-change hover:border-tertiary hover:bg-surface-container-high hover:-translate-y-0.5 active:scale-[0.99]"
+            >
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="px-2.5 py-0.5 rounded-full bg-tertiary-container/25 border border-tertiary/40 text-tertiary font-label text-label-sm">
+                    Grupos · 6 pax
+                  </span>
+                  <span class="font-mono text-title-lg text-tertiary tabular-nums">S/ 450.00</span>
+                </div>
+                <h3 class="font-headline text-headline-md text-on-surface">Box Caos (6 pax)</h3>
+                <p class="font-body text-body-md text-on-surface-variant">
+                  Mesa privada, 1 botella premium, 6 pulseras VIP y atención directa toda la noche.
+                </p>
+              </div>
+              <span class="inline-flex items-center gap-1 font-label text-label-lg text-tertiary group-hover:translate-x-1 transition-transform">
+                Reservar Box
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+              </span>
+            </button>
+          </div>
+        </section>
+
+        <!-- SECTION 4: Barra, Medianoche, 3 Pasos y Ubicación -->
+        <section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-md lg:gap-6 items-start">
+          <!-- Visuales destacados -->
+          <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+            <figure class="rounded-xl overflow-hidden border border-outline-variant bg-surface-container flex flex-col">
+              <img
+                src="assets/image_5.png"
+                alt="Bartender preparando tragos en la barra de Caos Disco"
+                class="w-full h-48 lg:h-56 object-cover"
+                loading="lazy"
+              />
+              <figcaption class="p-gutter-md font-label text-body-md text-on-surface-variant">
+                <strong class="text-on-surface block mb-0.5">Barra full equipada</strong>
+                Tragos de autor y promociones hasta medianoche.
+              </figcaption>
+            </figure>
+
+            <figure class="rounded-xl overflow-hidden border border-outline-variant bg-surface-container flex flex-col">
+              <img
+                src="assets/image_6.png"
+                alt="Show de luces láser y confeti a medianoche en Caos Disco"
+                class="w-full h-48 lg:h-56 object-cover"
+                loading="lazy"
+              />
+              <figcaption class="p-gutter-md font-label text-body-md text-on-surface-variant">
+                <strong class="text-on-surface block mb-0.5">Conteo de medianoche</strong>
+                Show de luces láser, confeti y sonido envolvente.
+              </figcaption>
+            </figure>
+          </div>
+
+          <!-- 3 Pasos + Ubicación -->
+          <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+            <div aria-labelledby="steps-heading" class="rounded-xl bg-surface-container-low border border-outline-variant p-gutter-md lg:p-6 flex flex-col gap-gutter-md">
+              <h2 id="steps-heading" class="font-headline text-headline-md text-on-surface text-balance">
+                Tu entrada en menos de 1 minuto
+              </h2>
+
+              <ol class="flex flex-col gap-gutter-sm">
+                <li class="flex items-start gap-gutter-sm">
+                  <span class="font-mono text-mono-md text-primary shrink-0">01</span>
+                  <p class="font-body text-body-md text-on-surface">Toca <strong>Comprar entrada</strong>, elige tu zona y coloca tu nombre y DNI.</p>
+                </li>
+                <li class="flex items-start gap-gutter-sm">
+                  <span class="font-mono text-mono-md text-yape shrink-0">02</span>
+                  <p class="font-body text-body-md text-on-surface">Paga al instante con <strong>Yape</strong> o tarjeta Visa / Mastercard.</p>
+                </li>
+                <li class="flex items-start gap-gutter-sm">
+                  <span class="font-mono text-mono-md text-whatsapp shrink-0">03</span>
+                  <p class="font-body text-body-md text-on-surface text-balance">Recibe tu <strong>QR digital</strong> y preséntalo en puerta con tu DNI físico.</p>
+                </li>
+              </ol>
+
+              <button
+                type="button"
+                data-nav="entradas"
+                class="w-full inline-flex items-center justify-center gap-gutter-sm rounded-full bg-yape text-on-yape px-gutter-lg py-3 font-label text-label-lg transition-all duration-state-change hover:bg-on-yape-container active:scale-95"
+              >
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">qr_code_2</span>
+                <span>Sacar mi pase QR</span>
+              </button>
+            </div>
+
+            <div class="rounded-xl bg-surface-container p-gutter-md border border-outline-variant flex items-start gap-gutter-sm">
+              <span class="material-symbols-outlined text-primary text-title-lg shrink-0" aria-hidden="true">location_on</span>
+              <div>
+                <h2 id="location-heading" class="font-title text-title-lg text-on-surface">Villa El Salvador — Lima Sur</h2>
+                <p class="font-body text-body-md text-on-surface-variant">
+                  Av. Juan Velasco Alvarado, cruce con Ruta C. Puertas abiertas desde las 11:00 p. m.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <!-- Footer web para escritorio -->
+      <footer class="hidden lg:block border-t border-outline-variant/40 bg-surface-container-low">
+        <div class="max-w-6xl mx-auto px-8 py-6 flex items-center justify-between gap-4 text-body-md text-on-surface-variant">
+          <div class="flex items-center gap-3">
+            <img src="assets/logo-caos.png" alt="Logo Caos Disco" class="w-8 h-8 rounded-md object-cover border border-outline-variant" />
+            <span><strong class="text-on-surface">Caos Disco</strong> · Supernova 2027 · Villa El Salvador</span>
+          </div>
+          <span>Evento exclusivo para mayores de 18 años · Presentar DNI físico</span>
+        </div>
+      </footer>
+
+      <!-- Sticky Bottom Funnel Dock (solo móvil / tablet) -->
+      <footer class="lg:hidden fixed bottom-0 left-0 right-0 z-30 bg-surface-container-high border-t border-outline-variant px-page-margin py-gutter-md">
+        <div class="max-w-md mx-auto grid grid-cols-2 gap-gutter-sm">
+          <a
+            href="https://wa.me/51999888777?text=Hola%20Caos%20Disco%2C%20quiero%20info%20para%20CAOS%20SUPERNOVA%202027"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center justify-center gap-gutter-xs rounded-full bg-whatsapp text-on-whatsapp px-gutter-md py-3.5 font-label text-label-lg transition-transform duration-state-change ease-state-change hover:bg-on-whatsapp-container active:scale-95"
+          >
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chat</span>
+            <span>WhatsApp</span>
+          </a>
+
+          <button
+            type="button"
+            data-nav="entradas"
+            class="inline-flex items-center justify-center gap-gutter-xs rounded-full bg-yape text-on-yape px-gutter-md py-3.5 font-label text-label-lg transition-transform duration-state-change ease-state-change hover:bg-on-yape-container active:scale-95"
+          >
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">qr_code_2</span>
+            <span>Comprar entrada</span>
+          </button>
+        </div>
+      </footer>
+    </div>
+
+    <!-- ====================================================================
+         VISTA 2: SELECTOR DE ENTRADAS Y CANTIDAD (MÓVIL + 2 COLUMNAS WEB)
+         ==================================================================== -->
+    <div id="view-entradas" class="view-panel flex flex-col flex-1" hidden>
+      <header class="sticky top-0 z-20 bg-surface/95 backdrop-blur-md border-b border-outline-variant/30">
+        <div class="max-w-5xl mx-auto px-page-margin lg:px-8 py-3.5 flex items-center justify-between gap-gutter-sm">
+          <div class="flex items-center gap-gutter-sm">
+            <button
+              type="button"
+              data-nav="landing"
+              aria-label="Volver al inicio"
+              class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-container border border-outline-variant text-on-surface hover:bg-surface-bright transition-colors shrink-0"
+            >
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_back</span>
+            </button>
+            <div>
+              <p class="font-headline text-title-lg text-on-surface leading-none">Caos Disco</p>
+              <p class="font-mono text-label-sm text-on-surface-variant">PASO 1 DE 2 · ELEGIR ENTRADAS</p>
+            </div>
+          </div>
+
+          <!-- Indicador de pasos en escritorio -->
+          <div class="hidden md:flex items-center gap-2 font-label text-label-sm">
+            <span class="px-3 py-1 rounded-full bg-primary/20 text-primary border border-primary/40">1. Entradas</span>
+            <span class="text-outline">→</span>
+            <span class="px-3 py-1 rounded-full bg-surface-container text-on-surface-variant border border-outline-variant">2. Checkout y QR</span>
+          </div>
+
+          <span role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-1.5 rounded-full bg-secondary-container text-on-secondary-container font-label text-label-sm">
+            <span class="inline-block w-2 h-2 rounded-full bg-whatsapp" aria-hidden="true"></span>
+            <span>Aforo limitado</span>
+          </span>
+        </div>
+      </header>
+
+      <main class="flex-1 w-full max-w-5xl mx-auto px-page-margin lg:px-8 pt-gutter-md lg:pt-8 pb-36 lg:pb-16">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg lg:gap-8 items-start">
+          <!-- Columna izquierda: Flyer + Selector de zona + Cantidad -->
+          <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+            <!-- Hero Flyer -->
+            <section aria-labelledby="event-title" class="relative rounded-xl overflow-hidden border border-outline-variant bg-surface-container">
+              <img
+                src="assets/image_1.png"
+                alt="Pista de baile iluminada en Caos Disco"
+                class="w-full h-44 sm:h-52 object-cover"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-surface/75 to-transparent flex flex-col justify-end p-gutter-md gap-gutter-xs">
+                <span class="font-mono text-mono-md text-primary">JUE 31 DIC · 11:00 PM – 6:00 AM</span>
+                <h1 id="event-title" class="font-display text-display-lg-mobile text-on-surface text-balance">
+                  CAOS - SUPERNOVA 2027
+                </h1>
+                <p class="font-body text-body-md text-on-surface-variant text-pretty">
+                  Ingreso rápido con pase QR digital · Lima Sur Open Mind.
+                </p>
+              </div>
+            </section>
+
+            <!-- Event Quick Facts -->
+            <section aria-label="Detalles del evento" class="grid grid-cols-2 gap-gutter-sm">
+              <div class="rounded-lg bg-surface-container-low border border-outline-variant p-gutter-md flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-primary text-title-lg shrink-0" aria-hidden="true">location_on</span>
+                <div>
+                  <p class="font-label text-label-sm text-on-surface-variant">Villa El Salvador</p>
+                  <p class="font-body text-body-md text-on-surface">Av. Juan Velasco y Ruta C</p>
+                </div>
+              </div>
+              <div class="rounded-lg bg-surface-container-low border border-outline-variant p-gutter-md flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-tertiary text-title-lg shrink-0" aria-hidden="true">verified</span>
+                <div>
+                  <p class="font-label text-label-sm text-on-surface-variant">Obligatorio</p>
+                  <p class="font-body text-body-md text-on-surface">Presentar DNI +18</p>
+                </div>
+              </div>
+            </section>
+
+            <!-- Step 1: Ticket Tier Selection -->
+            <section aria-labelledby="tiers-heading" class="flex flex-col gap-gutter-sm">
+              <div class="flex items-baseline justify-between gap-gutter-sm">
+                <h2 id="tiers-heading" class="font-headline text-headline-md text-on-surface">
+                  1. Elige tu entrada
+                </h2>
+                <span class="font-label text-label-sm text-on-surface-variant">Toca para seleccionar</span>
+              </div>
+
+              <div class="grid grid-cols-1 gap-gutter-sm" role="radiogroup" aria-labelledby="tiers-heading">
+                <div
+                  role="radio"
+                  aria-checked="true"
+                  tabindex="0"
+                  data-tier-id="general"
+                  class="tier-card w-full rounded-lg bg-surface-container-high p-gutter-md border border-primary flex flex-col gap-gutter-xs cursor-pointer transition-colors duration-state-change ease-state-change hover:bg-surface-bright focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary"
+                >
+                  <header class="flex items-center justify-between gap-gutter-sm">
+                    <div class="flex items-center gap-gutter-sm">
+                      <span class="material-symbols-outlined text-primary text-title-lg tier-check" aria-hidden="true" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                      <h3 class="font-title text-title-lg text-on-surface">Entrada General</h3>
+                    </div>
+                    <span class="font-mono text-mono-md text-primary tabular-nums tier-price-text">S/ 40.00</span>
+                  </header>
+                  <p class="font-body text-body-md text-on-surface-variant">
+                    Acceso pista principal + 1 trago de bienvenida antes de las 12 AM.
+                  </p>
+                </div>
+
+                <div
+                  role="radio"
+                  aria-checked="false"
+                  tabindex="0"
+                  data-tier-id="vip"
+                  class="tier-card w-full rounded-lg bg-surface-container p-gutter-md border border-outline-variant flex flex-col gap-gutter-xs cursor-pointer transition-colors duration-state-change ease-state-change hover:bg-surface-container-high focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary"
+                >
+                  <header class="flex items-center justify-between gap-gutter-sm">
+                    <div class="flex items-center gap-gutter-sm">
+                      <span class="material-symbols-outlined text-on-surface-variant text-title-lg tier-check" aria-hidden="true">radio_button_unchecked</span>
+                      <h3 class="font-title text-title-lg text-on-surface">Zona VIP</h3>
+                    </div>
+                    <span class="font-mono text-mono-md text-on-surface tabular-nums tier-price-text">S/ 80.00</span>
+                  </header>
+                  <p class="font-body text-body-md text-on-surface-variant">
+                    Segundo nivel con vista a cabina, barra exclusiva e ingreso rápido.
+                  </p>
+                </div>
+
+                <div
+                  role="radio"
+                  aria-checked="false"
+                  tabindex="0"
+                  data-tier-id="box"
+                  class="tier-card w-full rounded-lg bg-surface-container p-gutter-md border border-outline-variant flex flex-col gap-gutter-xs cursor-pointer transition-colors duration-state-change ease-state-change hover:bg-surface-container-high focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary"
+                >
+                  <header class="flex items-center justify-between gap-gutter-sm">
+                    <div class="flex items-center gap-gutter-sm">
+                      <span class="material-symbols-outlined text-on-surface-variant text-title-lg tier-check" aria-hidden="true">radio_button_unchecked</span>
+                      <h3 class="font-title text-title-lg text-on-surface">Box Caos (6 personas)</h3>
+                    </div>
+                    <span class="font-mono text-mono-md text-on-surface tabular-nums tier-price-text">S/ 450.00</span>
+                  </header>
+                  <p class="font-body text-body-md text-on-surface-variant">
+                    Mesa privada, 1 botella premium, 6 pulseras VIP y atención directa.
+                  </p>
+                </div>
+              </div>
+            </section>
+
+            <!-- Cantidad de entradas -->
+            <section aria-label="Cantidad de entradas" class="rounded-xl bg-surface-container border border-outline-variant p-gutter-md flex items-center justify-between gap-gutter-md">
+              <div>
+                <p class="font-title text-title-lg text-on-surface">2. Cantidad</p>
+                <p id="qty-unit-hint" class="font-body text-body-md text-on-surface-variant">Entrada General · S/ 40.00 c/u</p>
+              </div>
+
+              <div class="inline-flex items-center gap-gutter-sm bg-surface-container-low border border-outline-variant rounded-full p-1">
+                <button
+                  type="button"
+                  id="qty-minus-btn"
+                  aria-label="Disminuir cantidad"
+                  class="w-9 h-9 rounded-full bg-surface-container-high text-on-surface flex items-center justify-center hover:bg-surface-bright active:scale-95 disabled:opacity-40"
+                >
+                  <span class="material-symbols-outlined text-[20px]" aria-hidden="true">remove</span>
+                </button>
+                <span id="qty-value" class="font-mono text-title-lg text-on-surface tabular-nums min-w-[2ch] text-center">1</span>
+                <button
+                  type="button"
+                  id="qty-plus-btn"
+                  aria-label="Aumentar cantidad"
+                  class="w-9 h-9 rounded-full bg-primary text-on-primary flex items-center justify-center hover:bg-primary-container active:scale-95 disabled:opacity-40"
+                >
+                  <span class="material-symbols-outlined text-[20px]" aria-hidden="true">add</span>
+                </button>
+              </div>
+            </section>
+          </div>
+
+          <!-- Columna derecha (sticky en escritorio): Resumen + Pago + WhatsApp -->
+          <aside class="lg:col-span-5 lg:sticky lg:top-24 flex flex-col gap-gutter-md">
+            <!-- Tarjeta de resumen y pago (escritorio) -->
+            <div class="hidden lg:flex flex-col gap-gutter-md rounded-xl bg-surface-container-high border border-outline-variant p-6">
+              <div class="flex items-center justify-between gap-3">
+                <div>
+                  <p class="font-label text-label-sm text-primary">Tu selección</p>
+                  <h2 data-sync="summary-label" class="font-headline text-headline-md text-on-surface">Entrada General × 1</h2>
+                </div>
+                <img src="assets/logo-caos.png" alt="Logo Caos Disco" class="w-11 h-11 rounded-md object-cover border border-outline-variant shrink-0" />
+              </div>
+
+              <div class="border-t border-outline-variant pt-gutter-md flex items-center justify-between">
+                <span class="font-body text-body-md text-on-surface-variant">Total a pagar</span>
+                <span data-sync="total-amount" class="font-mono text-headline-md text-primary tabular-nums">S/ 40.00</span>
+              </div>
+
+              <button
+                type="button"
+                data-nav="checkout"
+                class="w-full inline-flex items-center justify-center gap-gutter-sm rounded-full bg-yape text-on-yape px-gutter-lg py-3.5 font-label text-label-lg transition-transform duration-state-change ease-state-change hover:bg-on-yape-container active:scale-95"
+              >
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">qr_code_2</span>
+                <span>Pagar con Yape o Tarjeta</span>
+              </button>
+
+              <p class="text-center font-label text-label-sm text-yape">Yape · Visa · Mastercard · Entrega QR inmediata</p>
+            </div>
+
+            <!-- WhatsApp directo -->
+            <section aria-labelledby="whatsapp-heading" class="rounded-xl bg-surface-container border border-outline-variant p-gutter-md lg:p-6 flex flex-col gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <h2 id="whatsapp-heading" class="font-headline text-headline-md text-on-surface">
+                  ¿Prefieres reservar o ir en grupo?
+                </h2>
+                <p class="font-body text-body-md text-on-surface-variant text-pretty">
+                  Escríbenos directo para listas, cumpleaños o confirmación inmediata de tu entrada.
+                </p>
+              </div>
+
+              <a
+                data-sync="whatsapp-reserve"
+                href="https://wa.me/51999888777"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="w-full inline-flex items-center justify-center gap-gutter-sm rounded-full bg-whatsapp text-on-whatsapp px-gutter-lg py-3.5 font-label text-label-lg transition-transform duration-state-change ease-state-change hover:bg-on-whatsapp-container active:scale-95"
+              >
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chat</span>
+                <span>Reservar por WhatsApp</span>
+              </a>
+            </section>
+          </aside>
+        </div>
+      </main>
+
+      <!-- Sticky Bottom Dock (solo móvil / tablet) -->
+      <footer class="lg:hidden fixed bottom-0 left-0 right-0 z-30 bg-surface-container-high border-t border-outline-variant px-page-margin py-gutter-md">
+        <div class="max-w-md mx-auto flex flex-col gap-gutter-sm">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <div>
+              <p data-sync="summary-label" class="font-label text-label-sm text-on-surface-variant">Entrada General × 1</p>
+              <p data-sync="dock-total-label" class="font-mono text-mono-md text-on-surface tabular-nums">Total: S/ 40.00</p>
+            </div>
+            <span class="font-label text-label-sm text-yape">Yape · Visa · Mastercard</span>
+          </div>
+
+          <button
+            type="button"
+            data-nav="checkout"
+            class="w-full inline-flex items-center justify-center gap-gutter-sm rounded-full bg-yape text-on-yape px-gutter-lg py-3.5 font-label text-label-lg transition-transform duration-state-change ease-state-change hover:bg-on-yape-container active:scale-95"
+          >
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">qr_code_2</span>
+            <span>Pagar con Yape o Tarjeta</span>
+          </button>
+        </div>
+      </footer>
+    </div>
+
+    <!-- ====================================================================
+         VISTA 3: CHECKOUT Y PAGO (MÓVIL + 2 COLUMNAS WEB)
+         ==================================================================== -->
+    <div id="view-checkout" class="view-panel flex flex-col flex-1" hidden>
+      <header class="sticky top-0 z-20 bg-surface/95 backdrop-blur-md border-b border-outline-variant/30">
+        <div class="max-w-5xl mx-auto px-page-margin lg:px-8 py-3.5 flex items-center justify-between gap-gutter-sm">
+          <div class="flex items-center gap-gutter-sm">
+            <button
+              type="button"
+              data-nav="entradas"
+              aria-label="Volver a elegir entradas"
+              class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-container border border-outline-variant text-on-surface hover:bg-surface-bright transition-colors shrink-0"
+            >
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_back</span>
+            </button>
+            <div>
+              <h1 class="font-headline text-title-lg text-on-surface leading-tight">Checkout y Pago</h1>
+              <p class="font-mono text-label-sm text-on-surface-variant">PASO 2 DE 2 · CAOS - SUPERNOVA 2027</p>
+            </div>
+          </div>
+
+          <div class="hidden md:flex items-center gap-2 font-label text-label-sm">
+            <button type="button" data-nav="entradas" class="px-3 py-1 rounded-full bg-surface-container text-on-surface-variant border border-outline-variant hover:text-on-surface">
+              1. Entradas
+            </button>
+            <span class="text-outline">→</span>
+            <span class="px-3 py-1 rounded-full bg-yape-container text-on-yape-container border border-yape">2. Checkout y QR</span>
+          </div>
+
+          <span role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-1.5 rounded-full bg-secondary-container text-on-secondary-container font-label text-label-sm">
+            <span class="inline-block w-2 h-2 rounded-full bg-whatsapp" aria-hidden="true"></span>
+            <span>Pago seguro</span>
+          </span>
+        </div>
+      </header>
+
+      <main class="flex-1 w-full max-w-5xl mx-auto px-page-margin lg:px-8 pt-gutter-md lg:pt-8 pb-36 lg:pb-16">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg lg:gap-8 items-start">
+          <!-- Columna izquierda: Datos del asistente + Método de pago -->
+          <div class="lg:col-span-7 flex flex-col gap-gutter-lg order-2 lg:order-1">
+            <!-- Attendee Details -->
+            <section aria-labelledby="attendee-heading" class="flex flex-col gap-gutter-sm">
+              <h2 id="attendee-heading" class="font-headline text-headline-md text-on-surface">
+                1. Datos para tu pase QR
+              </h2>
+              <div class="rounded-xl bg-surface-container p-gutter-md lg:p-6 border border-outline-variant flex flex-col gap-gutter-md">
+                <label class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-sm text-on-surface-variant">Nombre completo</span>
+                  <input
+                    id="input-name"
+                    type="text"
+                    autocomplete="name"
+                    placeholder="Ej. Valeria Mendoza"
+                    class="w-full rounded-md bg-surface-container-low border border-outline-variant text-on-surface px-3 py-2.5 font-body text-body-md placeholder:text-on-surface-variant/60 focus:border-primary focus:ring-primary"
+                  />
+                </label>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm">
+                  <label class="flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-sm text-on-surface-variant">DNI (+18 obligatorio)</span>
+                    <input
+                      id="input-dni"
+                      type="text"
+                      inputmode="numeric"
+                      maxlength="8"
+                      placeholder="72481920"
+                      class="w-full rounded-md bg-surface-container-low border border-outline-variant text-on-surface px-3 py-2.5 font-mono text-mono-md placeholder:text-on-surface-variant/60 focus:border-primary focus:ring-primary"
+                    />
+                  </label>
+                  <label class="flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-sm text-on-surface-variant">WhatsApp</span>
+                    <input
+                      id="input-phone"
+                      type="tel"
+                      inputmode="numeric"
+                      maxlength="11"
+                      placeholder="987 654 321"
+                      class="w-full rounded-md bg-surface-container-low border border-outline-variant text-on-surface px-3 py-2.5 font-mono text-mono-md placeholder:text-on-surface-variant/60 focus:border-primary focus:ring-primary"
+                    />
+                  </label>
+                </div>
+
+                <p id="form-error-msg" hidden class="rounded-md bg-error-container/40 border border-error/60 px-3 py-2 font-body text-body-md text-on-error-container"></p>
+              </div>
+            </section>
+
+            <!-- Payment Method -->
+            <section aria-labelledby="payment-heading" class="flex flex-col gap-gutter-sm">
+              <h2 id="payment-heading" class="font-headline text-headline-md text-on-surface">
+                2. Método de pago
+              </h2>
+
+              <div class="grid grid-cols-2 gap-gutter-sm" role="tablist" aria-label="Elegir método de pago">
+                <button
+                  id="checkout-tab-yape"
+                  type="button"
+                  role="tab"
+                  aria-selected="true"
+                  class="rounded-md py-3 px-gutter-sm font-label text-label-lg bg-yape-container text-on-yape-container border border-yape flex items-center justify-center gap-gutter-xs transition-colors duration-state-change ease-state-change"
+                >
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">qr_code_2</span>
+                  <span>Yape</span>
+                </button>
+                <button
+                  id="checkout-tab-card"
+                  type="button"
+                  role="tab"
+                  aria-selected="false"
+                  class="rounded-md py-3 px-gutter-sm font-label text-label-lg bg-surface-container text-on-surface-variant border border-outline-variant flex items-center justify-center gap-gutter-xs transition-colors duration-state-change ease-state-change"
+                >
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">credit_card</span>
+                  <span>Tarjeta</span>
+                </button>
+              </div>
+
+              <!-- Yape Panel -->
+              <div id="checkout-panel-yape" class="rounded-xl bg-surface-container p-gutter-md lg:p-6 border border-outline-variant flex flex-col gap-gutter-md">
+                <div class="flex items-center gap-gutter-md">
+                  <div id="yape-qr-box" class="qr-box w-24 h-24 sm:w-28 sm:h-28 shrink-0 rounded-lg bg-white p-1.5 border-2 border-yape flex items-center justify-center">
+                    <span class="material-symbols-outlined text-display-lg-mobile text-on-yape" aria-hidden="true">qr_code_2</span>
+                  </div>
+                  <div class="flex flex-col gap-gutter-xs flex-1">
+                    <p class="font-label text-label-sm text-yape">Yape oficial Caos Disco</p>
+                    <div class="flex items-center gap-gutter-xs flex-wrap">
+                      <p class="font-mono text-title-lg text-on-surface tabular-nums">999 888 777</p>
+                      <button
+                        type="button"
+                        id="copy-yape-btn"
+                        class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-sm bg-yape-container/80 text-on-yape-container font-label text-label-sm hover:bg-yape-container active:scale-95"
+                      >
+                        <span class="material-symbols-outlined text-[14px]" aria-hidden="true">content_copy</span>
+                        <span>Copiar</span>
+                      </button>
+                    </div>
+                    <p class="font-body text-body-md text-on-surface-variant">Titular: Caos Disco SAC</p>
+                  </div>
+                </div>
+
+                <label class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-sm text-on-surface-variant">Código de aprobación Yape (opcional para demo)</span>
+                  <input
+                    id="input-yape-code"
+                    type="text"
+                    inputmode="numeric"
+                    maxlength="8"
+                    placeholder="Ej. 482910"
+                    class="w-full rounded-md bg-surface-container-low border border-outline-variant text-on-surface px-3 py-2 font-mono text-mono-md placeholder:text-on-surface-variant/60 focus:border-yape focus:ring-yape"
+                  />
+                </label>
+
+                <p class="font-body text-body-md text-on-surface-variant text-pretty">
+                  Escanea el QR o yapea al número indicado y presiona confirmar para generar tu pase QR al instante.
+                </p>
+              </div>
+
+              <!-- Card Panel -->
+              <div id="checkout-panel-card" hidden class="rounded-xl bg-surface-container p-gutter-md lg:p-6 border border-outline-variant flex flex-col gap-gutter-md">
+                <label class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-sm text-on-surface-variant">Número de tarjeta (Visa / Mastercard)</span>
+                  <input
+                    id="input-card-number"
+                    type="text"
+                    inputmode="numeric"
+                    maxlength="19"
+                    placeholder="4557 1234 5678 8890"
+                    class="w-full rounded-md bg-surface-container-low border border-outline-variant text-on-surface px-3 py-2.5 font-mono text-mono-md placeholder:text-on-surface-variant/60 focus:border-yape focus:ring-yape"
+                  />
+                </label>
+                <div class="grid grid-cols-2 gap-gutter-sm">
+                  <label class="flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-sm text-on-surface-variant">Vencimiento</span>
+                    <input
+                      id="input-card-expiry"
+                      type="text"
+                      inputmode="numeric"
+                      maxlength="5"
+                      placeholder="08/28"
+                      class="w-full rounded-md bg-surface-container-low border border-outline-variant text-on-surface px-3 py-2.5 font-mono text-mono-md placeholder:text-on-surface-variant/60 focus:border-yape focus:ring-yape"
+                    />
+                  </label>
+                  <label class="flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-sm text-on-surface-variant">CVV</span>
+                    <input
+                      id="input-card-cvv"
+                      type="password"
+                      inputmode="numeric"
+                      maxlength="4"
+                      placeholder="•••"
+                      class="w-full rounded-md bg-surface-container-low border border-outline-variant text-on-surface px-3 py-2.5 font-mono text-mono-md placeholder:text-on-surface-variant/60 focus:border-yape focus:ring-yape"
+                    />
+                  </label>
+                </div>
+                <p class="font-body text-label-sm text-on-surface-variant">
+                  Modo demo seguro: no se realiza ningún cobro real a tu tarjeta.
+                </p>
+              </div>
+            </section>
+          </div>
+
+          <!-- Columna derecha (arriba en móvil, sticky en escritorio): Resumen + Confirmar + Soporte -->
+          <aside class="lg:col-span-5 lg:sticky lg:top-24 flex flex-col gap-gutter-md order-1 lg:order-2">
+            <!-- Order Summary Card -->
+            <article class="w-full rounded-xl bg-surface-container-high p-gutter-md lg:p-6 border border-outline-variant flex flex-col gap-gutter-md">
+              <header class="flex items-start justify-between gap-gutter-sm">
+                <div>
+                  <p class="font-label text-label-sm text-primary">Resumen de reserva</p>
+                  <h2 data-sync="summary-label" class="font-headline text-title-lg lg:text-headline-md text-on-surface">Entrada General × 1</h2>
+                </div>
+                <img
+                  src="assets/logo-caos.png"
+                  alt="Logo Caos Disco"
+                  class="w-11 h-11 rounded-md object-cover border border-outline-variant shrink-0"
+                />
+              </header>
+
+              <p class="font-body text-body-md text-on-surface-variant">
+                Jue 31 Dic · 11:00 PM · Villa El Salvador (Av. Juan Velasco y Ruta C)
+              </p>
+
+              <div class="flex items-center justify-between gap-gutter-sm pt-gutter-sm border-t border-outline-variant">
+                <button type="button" data-nav="entradas" class="font-label text-label-sm text-yape underline underline-offset-2 hover:text-on-yape-container">
+                  Cambiar entrada
+                </button>
+                <span data-sync="total-amount" class="font-mono text-title-lg text-primary tabular-nums">S/ 40.00</span>
+              </div>
+
+              <!-- Botón confirmar en escritorio -->
+              <button
+                type="button"
+                data-action="confirm-checkout"
+                class="hidden lg:inline-flex w-full items-center justify-center gap-gutter-sm rounded-full bg-yape text-on-yape px-gutter-lg py-3.5 font-label text-label-lg transition-all duration-state-change ease-state-change hover:bg-on-yape-container active:scale-95 disabled:opacity-60"
+              >
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">verified</span>
+                <span data-sync="confirm-label">Confirmar pago S/ 40.00</span>
+              </button>
+            </article>
+
+            <!-- Direct WhatsApp Support -->
+            <section aria-label="Soporte por WhatsApp" class="rounded-xl bg-surface-container-low border border-outline-variant p-gutter-md flex items-center justify-between gap-gutter-sm">
+              <div>
+                <p class="font-title text-title-lg text-on-surface">¿Necesitas ayuda?</p>
+                <p class="font-body text-body-md text-on-surface-variant">Atención directa por WhatsApp</p>
+              </div>
+              <a
+                data-sync="checkout-help-wa"
+                href="https://wa.me/51999888777"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="shrink-0 inline-flex items-center justify-center gap-gutter-xs rounded-full bg-whatsapp text-on-whatsapp px-gutter-md py-2.5 font-label text-label-lg transition-transform duration-state-change ease-state-change hover:bg-on-whatsapp-container active:scale-95"
+              >
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chat</span>
+                <span>WhatsApp</span>
+              </a>
+            </section>
+          </aside>
+        </div>
+      </main>
+
+      <!-- Sticky Bottom Payment Action (solo móvil / tablet) -->
+      <footer class="lg:hidden fixed bottom-0 left-0 right-0 z-30 bg-surface-container-high border-t border-outline-variant px-page-margin py-gutter-md">
+        <div class="max-w-md mx-auto flex flex-col gap-gutter-sm">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <span class="font-label text-label-sm text-on-surface-variant">Total a confirmar</span>
+            <span data-sync="total-amount" class="font-mono text-mono-md text-on-surface tabular-nums">S/ 40.00</span>
+          </div>
+
+          <button
+            type="button"
+            data-action="confirm-checkout"
+            class="w-full inline-flex items-center justify-center gap-gutter-sm rounded-full bg-yape text-on-yape px-gutter-lg py-3.5 font-label text-label-lg transition-all duration-state-change ease-state-change hover:bg-on-yape-container active:scale-95 disabled:opacity-60"
+          >
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">verified</span>
+            <span data-sync="confirm-label">Confirmar pago S/ 40.00</span>
+          </button>
+        </div>
+      </footer>
+    </div>
+
+    <!-- ====================================================================
+         MODAL 1: PASE QR DIGITAL CONFIRMADO
+         ==================================================================== -->
+    <dialog
+      id="success-dialog"
+      aria-labelledby="success-title"
+      aria-describedby="success-desc"
+      class="w-[calc(100%-24px)] max-w-sm rounded-xl bg-surface-container-high text-on-surface border border-outline-variant p-gutter-lg"
+    >
+      <header class="flex items-start justify-between gap-gutter-md mb-gutter-md">
+        <div>
+          <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-whatsapp-container text-on-whatsapp-container font-label text-label-sm mb-1">
+            <span class="material-symbols-outlined text-[14px]" aria-hidden="true">check_circle</span>
+            Pase validado
+          </span>
+          <h2 id="success-title" class="font-headline text-headline-md text-on-surface">¡Reserva confirmada!</h2>
+          <p id="success-desc" class="font-body text-body-md text-on-surface-variant">
+            Presenta este QR junto con tu DNI +18 en puerta.
+          </p>
+        </div>
+        <button
+          id="close-success-btn"
+          type="button"
+          aria-label="Cerrar pase"
+          class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-surface-container text-on-surface border border-outline-variant hover:bg-surface-bright shrink-0"
+        >
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+        </button>
+      </header>
+
+      <div class="rounded-xl bg-surface-container p-gutter-md border border-primary/40 flex flex-col items-center text-center gap-gutter-sm mb-gutter-md">
+        <div id="pass-qr-container" class="qr-box w-44 h-44 rounded-lg bg-white p-2.5 border-2 border-primary flex items-center justify-center"></div>
+
+        <p id="pass-code" class="font-mono text-title-lg text-primary tabular-nums tracking-wider">CAOS-2027-0000</p>
+
+        <div class="w-full pt-gutter-sm border-t border-outline-variant/60 flex flex-col gap-1 text-left">
+          <div class="flex justify-between gap-2 text-body-md">
+            <span class="text-on-surface-variant">Titular</span>
+            <span id="pass-attendee" class="text-on-surface font-semibold text-right">—</span>
+          </div>
+          <div class="flex justify-between gap-2 text-body-md">
+            <span class="text-on-surface-variant">DNI</span>
+            <span id="pass-dni" class="font-mono text-on-surface tabular-nums">—</span>
+          </div>
+          <div class="flex justify-between gap-2 text-body-md">
+            <span class="text-on-surface-variant">Entrada</span>
+            <span id="pass-tier" class="text-on-surface font-semibold text-right">—</span>
+          </div>
+          <div class="flex justify-between gap-2 text-body-md">
+            <span class="text-on-surface-variant">Total pagado</span>
+            <span id="pass-total" class="font-mono text-primary tabular-nums">—</span>
+          </div>
+        </div>
+      </div>
+
+      <footer class="flex flex-col gap-gutter-sm">
+        <a
+          id="pass-wa-link"
+          href="https://wa.me/51999888777"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="w-full inline-flex items-center justify-center gap-gutter-sm rounded-full bg-whatsapp text-on-whatsapp px-gutter-lg py-3 font-label text-label-lg hover:bg-on-whatsapp-container active:scale-95"
+        >
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chat</span>
+          <span>Enviar pase a mi WhatsApp</span>
+        </a>
+
+        <button
+          id="download-pass-btn"
+          type="button"
+          class="w-full inline-flex items-center justify-center gap-gutter-sm rounded-full bg-surface-container text-on-surface border border-outline-variant px-gutter-lg py-2.5 font-label text-label-lg hover:bg-surface-bright active:scale-95"
+        >
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">download</span>
+          <span>Descargar pase PNG</span>
+        </button>
+      </footer>
+    </dialog>
+
+    <!-- ====================================================================
+         MODAL 2: MIS PASES GUARDADOS (localStorage)
+         ==================================================================== -->
+    <dialog
+      id="my-passes-dialog"
+      aria-labelledby="my-passes-title"
+      class="w-[calc(100%-24px)] max-w-sm rounded-xl bg-surface-container-high text-on-surface border border-outline-variant p-gutter-lg"
+    >
+      <header class="flex items-start justify-between gap-gutter-md mb-gutter-md">
+        <div>
+          <h2 id="my-passes-title" class="font-headline text-headline-md text-on-surface">Mis pases QR</h2>
+          <p class="font-body text-body-md text-on-surface-variant">Guardados en este dispositivo</p>
+        </div>
+        <button
+          id="close-my-passes-btn"
+          type="button"
+          aria-label="Cerrar mis pases"
+          class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-surface-container text-on-surface border border-outline-variant hover:bg-surface-bright shrink-0"
+        >
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+        </button>
+      </header>
+
+      <ul id="my-passes-list" class="flex flex-col gap-gutter-sm max-h-80 overflow-y-auto mb-gutter-md"></ul>
+
+      <footer class="flex items-center justify-between gap-gutter-sm">
+        <button
+          id="clear-passes-btn"
+          type="button"
+          class="font-label text-label-sm text-error hover:underline"
+        >
+          Borrar historial local
+        </button>
+        <button
+          type="button"
+          id="close-my-passes-footer-btn"
+          class="rounded-full bg-surface-container border border-outline-variant px-gutter-md py-2 font-label text-label-lg text-on-surface hover:bg-surface-bright"
+        >
+          Cerrar
+        </button>
+      </footer>
+    </dialog>
+
+    <!-- Toast de notificaciones -->
+    <div
+      id="toast"
+      role="status"
+      aria-live="polite"
+      class="toast-banner fixed top-20 left-1/2 -translate-x-1/2 z-50 pointer-events-none opacity-0 -translate-y-2 rounded-full bg-inverse-surface text-surface-container-lowest px-4 py-2 font-label text-label-sm shadow-lg"
+    ></div>
+  </div>
+
+  <script src="app.js?v=2"></script>
+</body>
+</html>
