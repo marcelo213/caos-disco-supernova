@@ -1,8 +1,8 @@
 # Caos Disco — Supernova 2027 (Embudo de Venta de Entradas + Pase QR)
 
-Aplicación web *mobile-first* de venta de entradas para eventos nocturnos en Lima Sur (**Caos Disco — Supernova 2027**). Diseñada originalmente en **Google Stitch** y transformada en un embudo interactivo completo con **HTML5, Tailwind CSS y JavaScript Vanilla (ES6+)**, lista para desplegar en Vercel o Netlify.
+Aplicación web *responsive* (escritorio + móvil) de venta de entradas para eventos nocturnos en Lima Sur (**Caos Disco — Supernova 2027**). Diseñada originalmente en **Google Stitch** y transformada en un embudo interactivo completo con **HTML5, Tailwind CSS y JavaScript Vanilla (ES6+)**, desplegada en producción en Vercel.
 
-> **Demo en vivo:** _(Agrega aquí tu URL de Vercel o Netlify cuando despliegues este proyecto)_
+> **Demo en vivo:** https://caos-disco-supernova.vercel.app
 
 ## Funcionalidades implementadas
 
